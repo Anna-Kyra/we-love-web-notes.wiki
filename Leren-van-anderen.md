@@ -184,7 +184,50 @@ Wanneer je op de wiki klikt van zijn ['client-website'](https://github.com/chris
 **GitHub:** https://github.com/akikosophia/ 
 ## HTML
 
+### Form
+
+```HTML
+
+            <form> 
+              <button type="button"> <svg class="account-human" xmlns="http://www.w3.org/2000/svg" height="24" fill="currentColor" role="presentation" viewBox="0 0 48 48" class="mr-1 -mt-1"><path d="M24 9a8 8 0 108 8 8 8 0 00-8-8zm0 13a5 5 0 115-5 5 5 0 01-5 5z"></path><path d="M24 3a21 21 0 1021 21A21 21 0 0024 3zm-9 36.56V35c0-2.45 2.12-4.48 4.91-4.91A7.16 7.16 0 0121 30h6a7.16 7.16 0 011.09.09C30.88 30.52 33 32.55 33 35v4.56a17.85 17.85 0 01-18 0zm21-2.19V34.5a1.48 1.48 0 00-.06-.4c-.5-4-4.31-7.1-8.94-7.1h-6c-4.63 0-8.44 3.11-8.94 7.1a1.48 1.48 0 00-.06.4v2.88a18 18 0 1124 0z"></path></svg> </button>
+              <button type="button"> <svg class="account-human" xmlns="http://www.w3.org/2000/svg" height="24" fill="currentColor" role="presentation" viewBox="0 0 48 48" class="mr-1 -mt-1"><path d="M24 9a8 8 0 108 8 8 8 0 00-8-8zm0 13a5 5 0 115-5 5 5 0 01-5 5z"></path><path d="M24 3a21 21 0 1021 21A21 21 0 0024 3zm-9 36.56V35c0-2.45 2.12-4.48 4.91-4.91A7.16 7.16 0 0121 30h6a7.16 7.16 0 011.09.09C30.88 30.52 33 32.55 33 35v4.56a17.85 17.85 0 01-18 0zm21-2.19V34.5a1.48 1.48 0 00-.06-.4c-.5-4-4.31-7.1-8.94-7.1h-6c-4.63 0-8.44 3.11-8.94 7.1a1.48 1.48 0 00-.06.4v2.88a18 18 0 1124 0z"></path></svg> </button>
+              <button type="button"> <svg class="account-human" xmlns="http://www.w3.org/2000/svg" height="24" fill="currentColor" role="presentation" viewBox="0 0 48 48" class="mr-1 -mt-1"><path d="M24 9a8 8 0 108 8 8 8 0 00-8-8zm0 13a5 5 0 115-5 5 5 0 01-5 5z"></path><path d="M24 3a21 21 0 1021 21A21 21 0 0024 3zm-9 36.56V35c0-2.45 2.12-4.48 4.91-4.91A7.16 7.16 0 0121 30h6a7.16 7.16 0 011.09.09C30.88 30.52 33 32.55 33 35v4.56a17.85 17.85 0 01-18 0zm21-2.19V34.5a1.48 1.48 0 00-.06-.4c-.5-4-4.31-7.1-8.94-7.1h-6c-4.63 0-8.44 3.11-8.94 7.1a1.48 1.48 0 00-.06.4v2.88a18 18 0 1124 0z"></path></svg> </button>
+            </article>
+            <p> Deze drie buttons linken naar de profielen van de andere bijdragers aan de lijst.</p>
+            <p> Code buttons:</p>
+            <img src="../assets/n6QjbviJ2Z.png" alt="css-code-form-button">
+            <img src="../assets/iq4DgAfOeH.png" alt="css-code-account-human">
+            <img src="../assets/AFp5GuQbXM.png" alt="html-code-form">
+          </form>
+
+```
+
+Een `<form>` element gebruik je als een soort container met verschillende input elementen.
+
+[Permalink](https://github.com/Akikosophia/look-and-feel-living-styleguide/blob/82e3e4e9d4023857ea5b3e94a5fbe487de495418/Pages-html/Iconsbuttons.html#L115-L125)
+
+> The `<form>` element is a container for different types of input elements, such as: text fields, checkboxes, radio buttons, submit buttons, etc. - [W3 Schools](https://www.w3schools.com/tags/tag_form.asp)
+
+> This element formally defines a form. It's a container element like a `<section>` or `<footer>` element, but specifically for containing forms; it also supports some specific attributes to configure the way the form behaves. - [MDM web docs_](https://developer.mozilla.org/en-US/docs/Learn/Forms/Your_first_form)
+
 ## CSS
+
+### OBJECT-FIT
+
+```CSS
+
+    object-fit: cover;
+
+```
+
+Werkt ongeveer het zelfde als `background-size: ..;`, maar dan met bijvoorbeeld een `img` of `<video>` element.
+
+[Permalink](https://github.com/Akikosophia/look-and-feel-corporate-identity/blob/33486c95770fb93c1b6e8712d95b3795e4d16790/style.css#L128)
+
+> The object-fit CSS property sets how the content of a replaced element, such as an `<img>` or `<video>`, should be resized to fit its container.
+You can alter the alignment of the replaced element's content object within the element's box using the object-position property. - [MDM web docs_](https://developer.mozilla.org/en-US/docs/Web/CSS/object-fit?retiredLocale=nl)
+
+
 
 ## DOCUMENTEREN
 
