@@ -227,6 +227,61 @@ Werkt ongeveer het zelfde als `background-size: ..;`, maar dan met bijvoorbeeld 
 > The object-fit CSS property sets how the content of a replaced element, such as an `<img>` or `<video>`, should be resized to fit its container.
 You can alter the alignment of the replaced element's content object within the element's box using the object-position property. - [MDM web docs_](https://developer.mozilla.org/en-US/docs/Web/CSS/object-fit?retiredLocale=nl)
 
+## JAVASCRIPT
+
+### Darkmode
+
+```JS
+
+  const theme = localStorage.getItem('theme');
+  
+  if (theme) { 
+      document.body.classList.add('dark-mode');
+  }
+  
+  themeToggleBtn.addEventListener('click', () => {
+      document.body.classList.toggle('dark-mode');
+      if (document.body.classList.contains('dark-mode')) {
+          localStorage.setItem('theme', 'darkmode'); localStorage.removeItem('theme2');
+      } else {
+          localStorage.removeItem('theme');
+      }
+  });
+
+```
+
+Stukje JavaScript met een `.theme-toggle` voor dark/lightmode. Voor de Funda site hebben ze verschillende thema's gemaakt die verwisseld kan worden met wat voor een theme de user heeft op hun webbrowser, neem ik aan. 
+
+[Permalink](https://github.com/Akikosophia/look-and-feel-living-styleguide/blob/82e3e4e9d4023857ea5b3e94a5fbe487de495418/Pages-html/Iconsbuttons.html#L162-L175)
+
+### Contrast mode
+
+```JS
+
+  const themecontrastToggleBtn = document.querySelector('.theme-toggle-contrast');
+  
+  const theme2 = localStorage.getItem('theme2');
+  
+  if (theme2) { 
+      document.body.classList.add('contrast-mode');
+  }
+  
+  themecontrastToggleBtn.addEventListener('click', () => {
+      document.body.classList.toggle('contrast-mode');
+      if (document.body.classList.contains('contrast-mode')) {
+          localStorage.setItem('theme2', 'contrast-mode'); localStorage.removeItem('theme');
+      } else {
+          localStorage.removeItem('theme2');
+      }
+  
+  });
+
+```
+
+Niet alleen is e reen darkmode `.theme-toggle` aanwezig maar er is ook een voor contrast die `.theme-toggle-contrast` wordt genoemd. Dit is de modus voor mensen met kleurenblindheid. De twee teams worden met elkaar verwisselt met `localStorage.removeItem` en `if` en `else`. 
+`const theme` = darkmode en `const theme2` = contrast mode.
+
+[Permalink](https://github.com/Akikosophia/look-and-feel-living-styleguide/blob/82e3e4e9d4023857ea5b3e94a5fbe487de495418/Pages-html/Iconsbuttons.html#L178-L194)
 
 
 ## DOCUMENTEREN
@@ -242,3 +297,19 @@ You can alter the alignment of the replaced element's content object within the 
 
 
 # Eigen evaluatie
+
+
+## Documenteren
+
+### `<Code>`
+Ik heb gezien dat wanneer mensen code in hun wiki willen zetten er een screenshot word gebruikt. Er wordt niet gebruik gemaakt van de `<code>` en de ` ```CSS haakjes ``` ` waarmee je dit schoon kan documenteren. Al moet ik zeggen dat ik hier ook pas achter kwam hoe je dit gebruikt in deze opdracht :). Dus ik kon hier eigenlijk wel goed oefening met mijn documentatie.
+
+Hieronder toch nog wel een screenshot van wat ik precies bedoel.
+
+<img width="214" alt="Scherm­afbeelding 2023-11-28 om 21 57 41" src="https://github.com/Anna-Kyra/we-love-web-notes/assets/144000242/e7c8f17e-fb9d-4b4c-a48e-15e9b188e910">
+<img width="257" alt="Scherm­afbeelding 2023-11-28 om 21 58 21" src="https://github.com/Anna-Kyra/we-love-web-notes/assets/144000242/1681c8ce-12d8-4aee-9bdc-7aa35d87066d">
+
+> video met uitleg hierover: https://www.youtube.com/watch?v=4gPJV96fvno
+
+
+
