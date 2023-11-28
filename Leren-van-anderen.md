@@ -177,6 +177,7 @@ Chris heeft ook voor de deeltaken een ReadMe gemaakt, inplaats van alleen de lee
 ### Pages
 <img width="1252" alt="Scherm­afbeelding 2023-11-28 om 20 18 57" src="https://github.com/Anna-Kyra/we-love-web-notes/assets/144000242/1328e74e-9b65-4ecd-80a1-f2b1929b3d4c">
 
+Wanneer je op de wiki klikt van zijn ['client-website'](https://github.com/christoph3r3w/MiddenWest-client-website/wiki) kom je op een menu van zijn pages terecht. Dit kan handig zijn als je alleen wilt refereren naar je pagina's. Dit is wat er gebeurt als je geen Home page gebruikt. Dit is overzichtelijk en zo kan de bezoek van je wiki meteen naar zijn page gaan die hij/zij zoekt.
 
 
 # Akiko
