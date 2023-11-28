@@ -6,4 +6,4 @@
 
 # Andere notities:
 
-1. Leren van anderen (1.5.3)
+1. [Leren van anderen (1.5.3)](https://github.com/Anna-Kyra/we-love-web-notes/wiki/Leren-van-anderen)
