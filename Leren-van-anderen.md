@@ -1,6 +1,14 @@
 # CHRISTOPHER
 **GitHub:** https://github.com/christoph3r3w/
 ## HTML
+### ASIDE
+<img width="896" alt="Scherm­afbeelding 2023-11-28 om 17 53 04" src="https://github.com/Anna-Kyra/we-love-web-notes/assets/144000242/824c21a9-1fa4-4f2b-8cef-71cd1b0ee67b">
+
+Voor de main navigatie van de styleguide heeft Chris `<aside>` gebruikt. Ik wist nog niet dat dit bestond, en ga dit zeker toepassen op mijn eigen navigatie die aan de linkerkant staat.
+
+[Permalink](https://github.com/christoph3r3w/look-and-feel-living-styleguide/blob/5f192c85561438eec423cbe722a9b42714aee9e6/index.html#L35C1-L62)
+
+
 
 ## CSS
 ### CUSTOM PROPERTIES
@@ -36,6 +44,18 @@ Met `scroll-padding-top: ..;` kan je met een `scroll-snap-type: proximity;` of `
 [Permalink](https://github.com/christoph3r3w/look-and-feel-living-styleguide/blob/5f192c85561438eec423cbe722a9b42714aee9e6/styles/style.css#L56)
 
 > The scroll-padding-* properties define offsets for the optimal viewing region of the scrollport: the region used as the target region for placing things in view of the user. This allows the author to exclude regions of the scrollport that are obscured by other content (such as fixed-positioned toolbars or sidebars), or to put more breathing room between a targeted element and the edges of the scrollport. - [MDN web docs_](https://developer.mozilla.org/en-US/docs/Web/CSS/scroll-padding)
+
+### CSS NESTING
+<img width="518" alt="Scherm­afbeelding 2023-11-28 om 17 37 33" src="https://github.com/Anna-Kyra/we-love-web-notes/assets/144000242/0372682c-2555-410e-8893-36683386ff6e">
+
+Blijkbaar kan je wanneer je selectors gebruikt met nesting de `&` onnodig maken, dus `& >` kan ook maar hoeft dus niet.
+
+[Permalink](https://github.com/christoph3r3w/look-and-feel-living-styleguide/blob/5f192c85561438eec423cbe722a9b42714aee9e6/styles/style.css#L66-L97)
+
+> <img width="789" alt="Scherm­afbeelding 2023-11-28 om 17 39 28" src="https://github.com/Anna-Kyra/we-love-web-notes/assets/144000242/e70485b3-5edc-4174-b159-53cede9443fa">
+- [MDN web docs_](https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_nesting/Using_CSS_nesting)
+
+
 
 
 
