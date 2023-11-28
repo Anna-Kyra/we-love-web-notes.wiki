@@ -291,17 +291,208 @@ Niet alleen is e reen darkmode `.theme-toggle` aanwezig maar er is ook een voor 
 
 Wanneer je samenwerkt forken van je teamgenoot. Zo kan je, je eigen wiki, ReadMe etc. hebben, maar dan met de link en code van degene waarvan je het hebt geforked. 
 
-# Patrick
-**GitHub:** https://github.com/Patrickkhr/
+# Jesse
+**GitHub:** https://github.com/OvenMagnetron/
 
 ## HTML
+### Description
+
+```HTML
+
+                <description>
+                    <a class="name">Anna-Kyra</a><br>
+                    <a class="description">Description</a>
+                </description>
+
+```
+
+Een element voor een beschrijving, is voor de beschrijving onder de `<img>` geplaatst. Ik kon hierover niet zoveel vinden op het internet, maar wel over description list elements (`<dl>`, `<dt>` en `<dd>`), zie notitie. Deze notatie vind ik een beetje lijken hoe je een list maakt maar dan met documentatie.
+
+[Permalink](https://github.com/OvenMagnetron/your-tribe-squad-page/blob/d6d3c193bac12c31e4c63fe1832b0f907733a888/members/index.html#L114-L117)
+
+> The `<dl>` HTML element represents a description list. The element encloses a list of groups of terms (specified using the `<dt>` element) and descriptions (provided by `<dd>` elements). Common uses for this element are to implement a glossary or to display metadata (a list of key-value pairs). - [MDN web docs_](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dl)
+
+### i tag
+
+```HTML
+
+   <i class="fa-solid fa-people-group"></i>
+
+```
+
+Een `<i>` tag word meestal vormgegeven als iets italics. Het is iets anders. Volgens mij hebben ze deze tag gebruikt als een soort `<span>`.
+
+[Permalink](https://github.com/OvenMagnetron/your-tribe-squad-page/blob/d6d3c193bac12c31e4c63fe1832b0f907733a888/members/index.html#L200C17-L200C57)
+
+> The `<i>` HTML element represents a range of text that is set off from the normal text for some reason, such as idiomatic text, technical terms, taxonomical designations, among others. Historically, these have been presented using italicized type, which is the original source of the `<i>` naming of this element. - [MDN web docs_](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/i)
+
+> The `<i>` tag defines a part of text in an alternate voice or mood. The content inside is typically displayed in _italic_. - [W3 schools](https://www.w3schools.com/tags/tag_i.asp#:~:text=The%20tag%20defines%20a,is%20typically%20displayed%20in%20italic.)
 
 ## CSS
 
+### Unset
+
+```CSS
+
+a {
+    color: unset;
+    cursor: pointer;
+    text-decoration: unset;
+}
+
+```
+
+Voor de a tag is er gebruik gemaakt van `color: unset;` en `text-decoration: unset;`. Dit is zodat die algemene vormgeving voor een link in de webbrowser ongedaan wordt gemaakt.
+
+[Permalink](https://github.com/OvenMagnetron/your-tribe-squad-page/blob/d6d3c193bac12c31e4c63fe1832b0f907733a888/styles/style.css#L51-L55)
+
+> The unset CSS keyword resets a property to its inherited value if the property naturally inherits from its parent, and to its initial if not. In other words, it behaves like the inherit keyword in the first case, when the property is an inherited property, and like the initial keyword in the second case, when the property is a non-inherited property.
+unset can be applied to any CSS property, including the CSS shorthand property all. - [MDN web docs_](https://developer.mozilla.org/en-US/docs/Web/CSS/unset)
+
+### MATCH-PARENT
+
+```CSS
+
+    text-align: -webkit-match-parent;
+
+```
+
+Is blijkbaar ongeveer hetzelfde als inherit, maar dan meer gecalculeerd met de parents direction. Wordt nog niet goed ondersteunt en heeft nog een `-webkit` nodig.
+
+[Permalink](https://github.com/OvenMagnetron/your-tribe-squad-page/blob/d6d3c193bac12c31e4c63fe1832b0f907733a888/styles/style.css#L75)
+
+> Similar to inherit, but the values start and end are calculated according to the parent's direction and are replaced by the appropriate left or right value. - [MDN web docs_](https://developer.mozilla.org/en-US/docs/Web/CSS/text-align)
+
+### MARGIN BLOCK
+
+```CSS
+
+    margin-block-end: 0.50em;
+
+```
+
+Heeft te maken met de margin in verhouding met hoe de schrijf richting/modus is.
+
+[Permalink](https://github.com/OvenMagnetron/your-tribe-squad-page/blob/d6d3c193bac12c31e4c63fe1832b0f907733a888/styles/style.css#L156C2-L156C2)
+
+> The margin-block-end CSS property defines the logical block end margin of an element, which maps to a physical margin depending on the element's writing mode, directionality, and text orientation. - [MDN web docs_](https://developer.mozilla.org/en-US/docs/Web/CSS/margin-block-end).
+
+Heb hier ook van geleerd hoe `writing-mode: ..;` werkt.
+
+
+### DARKMODE - custom properties
+
+```CSS
+
+body.dark {
+    --body-color: #18191a;
+    --sidebar-color: #242526;
+    --primary-color: #3a3b3c;
+    --primary-color-light: #3a3b3c;
+    --toggle-color: #fff;
+    --text-color: #ccc;
+}
+
+```
+
+Speciale custom properties voor darkmode, zie [JavaScript - Darkmode](https://github.com/Anna-Kyra/we-love-web-notes/wiki/Leren-van-anderen/_edit#darkmode-1).
+
+[Permalink](https://github.com/OvenMagnetron/oba/blob/73b8fd0258fd2840e060a88a76e7259e82ac05d8/styles/style.css#L55-L62C2)
+
+## JAVASCRIPT
+### NAVBAR
+```JS
+
+const body = document.querySelector('body'),
+  sidebar = body.querySelector('nav'),
+  toggle = body.querySelector(".toggle"),
+  searchBtn = body.querySelector(".search-box"),
+  modeSwitch = body.querySelector(".toggle-switch"),
+  modeText = body.querySelector(".mode-text");
+
+
+
+
+toggle.addEventListener("click", () => {
+  sidebar.classList.toggle("close");
+})
+
+
+searchBtn.addEventListener("click", () => {
+  sidebar.classList.remove("close");
+})
+
+```
+
+Hier staat hoe Jesse zijn navaar vouwbaar heeft gemaakt. Dit doet hij met behulp van een `classList.toggle` met als class `close`.
+
+[Permalink](https://github.com/OvenMagnetron/oba/blob/73b8fd0258fd2840e060a88a76e7259e82ac05d8/scripts/script.js#L1-L15)
+
+### Darkmode
+
+```JS
+
+modeSwitch.addEventListener("click", () => {
+  body.classList.toggle("dark");
+
+
+  if (body.classList.contains("dark")) {
+    modeText.innerText = "Light mode";
+  } else {
+    modeText.innerText = "Dark mode";
+
+
+  }
+
+```
+
+Hier is de mogelijkheid om met een modeSwitch darkmode te toggelen. Hier gebruikt hij ook een `classList.toggle` met als class `dark`.
+
+[Permalink](https://github.com/OvenMagnetron/oba/blob/73b8fd0258fd2840e060a88a76e7259e82ac05d8/scripts/script.js#L17-L25)
+
 ## DOCUMENTEREN
+
+### EMOTIES!!!
+
+<img width="312" alt="Scherm­afbeelding 2023-11-28 om 23 24 28" src="https://github.com/Anna-Kyra/we-love-web-notes/assets/144000242/b308a5b1-5dc7-45b3-a870-02e40d88504f">
+
+In de wiki van de squad page zijn de titels van de DLC pages met passende emoticons versierd. Dit maakt het menu nog overzichtelijker eigenlijk.
+
 
 
 # Eigen evaluatie
+
+## CSS
+
+### BEFORE - AFTER
+```CSS
+
+pre::before {
+  content: "HTML";
+  font-size: 0.8em;
+  color: #272932;
+  position: absolute;
+  top: 0.4em;
+  right: 0.4em;
+}
+
+```
+
+Ik maak veel gebruik van pseudo elementen zoals `::before` en `::after`. Dit is veel voorkomende code, maar ik heb het niet echt terug gezien bij anderen (ik kan er ook overheen hebben gelezen).
+
+[Permalink](https://github.com/KaanKalmi/look-and-feel-living-styleguide/blob/0458dcc84b410a944459036c5fc6431a75b5d14a/css/style.css#L185-L192C2)
+
+
+### BRIGHTNESS
+```CSS
+
+  filter: brightness(120%);
+
+```
+
+Filter met een brightness percentage vond ik erg handig om te gebruiken bij de hover en active states van bijvoorbeeld mijn buttons.
+
+[Permalink](https://github.com/KaanKalmi/look-and-feel-living-styleguide/blob/0458dcc84b410a944459036c5fc6431a75b5d14a/css/style.css#L258)
 
 
 ## Documenteren
