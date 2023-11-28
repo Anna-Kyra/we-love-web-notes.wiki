@@ -286,6 +286,11 @@ Niet alleen is e reen darkmode `.theme-toggle` aanwezig maar er is ook een voor 
 
 ## DOCUMENTEREN
 
+### Forken
+<img width="282" alt="Scherm­afbeelding 2023-11-28 om 22 18 46" src="https://github.com/Anna-Kyra/we-love-web-notes/assets/144000242/5996b3b3-f8b5-4ff0-971e-590f40dba33a">
+
+Wanneer je samenwerkt forken van je teamgenoot. Zo kan je, je eigen wiki, ReadMe etc. hebben, maar dan met de link en code van degene waarvan je het hebt geforked. 
+
 # Patrick
 **GitHub:** https://github.com/Patrickkhr/
 
@@ -311,5 +316,9 @@ Hieronder toch nog wel een screenshot van wat ik precies bedoel.
 
 > video met uitleg hierover: https://www.youtube.com/watch?v=4gPJV96fvno
 
+### Sidebar
+<img width="312" alt="Scherm­afbeelding 2023-11-28 om 22 26 06" src="https://github.com/Anna-Kyra/we-love-web-notes/assets/144000242/f48bd5a4-a0de-4e3c-8d24-0f35a635fcee">
+
+Dit heb ik van iemand uit mijn eigen groepje geleerd: het maken van een 'sidebar' bij je wiki. Zo is er overzichtelijk een menu te vinden, van bijvoorbeeld de DLC die ik nu altijd in mijn Sidebar wil zetten.
 
 
