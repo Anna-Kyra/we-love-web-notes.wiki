@@ -4,7 +4,7 @@
 2. CSS trickery _(ziek)_
 3. [NL Design System](https://github.com/Anna-Kyra/we-love-web-notes/wiki/2.-NL-Design-System)
 4. [Funda - sprintreview](https://github.com/Anna-Kyra/we-love-web-notes/wiki/4.-Funda-%E2%80%90-Sprintreview)
-5. Julia Miocene
+5. [Julia Miocene](https://github.com/Anna-Kyra/we-love-web-notes/wiki/5.-Julia-Miocene)
 6. Fenna de Wilde
 
 # Andere notities:
