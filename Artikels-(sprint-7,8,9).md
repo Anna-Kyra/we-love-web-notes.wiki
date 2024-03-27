@@ -8,6 +8,7 @@
 
 ### progressive enhancement
 * [Can I use](https://caniuse.com)
+* [Interop](https://wpt.fyi/interop-2024)
 
 ## ✨Design✨
 * [Pinterest](https://nl.pinterest.com) voor moodboards <3
