@@ -27,6 +27,7 @@
 * [Flux Academy](https://www.youtube.com/@FluxAcademy)
 * [Design course](https://www.youtube.com/@DesignCourse/featured)
 * [Developer Filip](https://www.youtube.com/@developerfilip)
+* [Duolingo](https://www.youtube.com/@duolingo) - duocon
 
 ### Conclusie
 Ik houd ervan om te leren met veel beeld en voorbeelden. Ben dus niet fan van artikelen lezen en hiervan te leren.
